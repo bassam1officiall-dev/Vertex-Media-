@@ -1,0 +1,6 @@
+{
+  "name": "Vertex Media",
+  "description": "منصة فيرتكس ميديا لإدارة السمعة الرقمية وتحسين محركات البحث SEO للشركات الرائدة في القاهرة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
